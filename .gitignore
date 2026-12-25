@@ -1,0 +1,8 @@
+node_modules/
+.next/
+dist/
+build/
+.gradle/
+.venv/
+.env
+.env.local

@@ -1,0 +1,10 @@
+{
+  "name": "example-node",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "node flags.js" },
+  "dependencies": {
+    "@openfeature/ofrep-provider": "0.2.5",
+    "@openfeature/server-sdk": "1.23.0"
+  }
+}
