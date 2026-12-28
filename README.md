@@ -69,7 +69,7 @@ Bolt, a brand of Globex: 500 MB (TARGETING_MATCH)
 
 ## More
 
-[Quickstarts for 13 platforms](https://company-flags.com/quickstarts/overview) ·
+[Quickstarts for every platform](https://company-flags.com/quickstarts/overview) ·
 [OFREP reference](https://company-flags.com/reference/api/ofrep) ·
 [Demo, no account needed](https://company-flags.com/demo)
 
